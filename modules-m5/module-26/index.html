@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="">
+    <div class="content-center"><h1 class="text-3xl font-bold text-red-700 align-middle">
+      Hello world!
+    </h1></div>
+  </body>
+  <div class="px-4">
+  <body class="bg-gray-100 px-4">
+    <h2 class="gap-7 ">Using Flexbox</h2>
+    <div class="flex flex-wrap gap-4">
+      <div class="box h-64 w-full border-4 rounded-2xl p-6.25 bg-purple-500/60 flex justify-center items-center font-bold text-3xl">box 1</div>
+      <div class="box h-64 w-full border-4 rounded-2xl p-6.25 bg-red-500/60 flex justify-center items-center font-bold text-3xl">box 2</div>
+      <div class="box h-64 w-full border-4 rounded-2xl p-6.25 flex justify-center items-center font-bold text-3xl bg-purple-500">box 3</div>
+    </div>
+
+    <h2 class="gap-7">Using Grid</h2>
+    <div class="grid md:grid-cols-12 gap-4">
+      <div class="box h-64 w-full border-4 rounded-2xl p-6.25 bg-red-500/60 flex justify-center items-center font-bold text-3xl col-span-1 md:col-span-2">box 4</div>
+      <div class="box h-64 w-full border-4 rounded-2xl p-6.25 bg-orange-500/70 flex justify-center items-center font-bold text-3xl col-span-1 md:col-span-5">box 5</div>
+      <div class="box h-64 w-full border-4 rounded-2xl p-6.25 bg-yellow-500/80 flex justify-center items-center font-bold text-3xl col-span-1 md:col-span-3">box 6</div>
+      <div class="box h-64 w-full border-4 rounded-2xl p-6.25 bg-green-500/90 flex justify-center items-center font-bold text-3xl col-span-1 md:col-span-2">box 7</div>
+    </div>
+    </div>
+  </body>
+</html>
