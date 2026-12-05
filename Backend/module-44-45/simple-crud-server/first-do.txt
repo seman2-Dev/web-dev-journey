@@ -1,0 +1,7 @@
+1. npm init -y
+2. npm install node
+3. npm install express cors
+4. Start the server with: nodemon index.js
+5. npm install dotenv --save
+6. Insert some dummy data with name and email field to the MongoDB (simpleCrudDB)
+7. Go to > MongoDB Docs > client library > node.js > CRUD Documents > Find Documents
