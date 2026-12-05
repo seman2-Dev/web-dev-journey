@@ -1,0 +1,12 @@
+{"timestamp":"00:00:00.863","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:03.036","source":"Server","level":"LOG","message":"user session in Navbar null"}
+{"timestamp":"00:00:03.169","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:03.316","source":"Browser","level":"LOG","message":"user session in Navbar null"}
+{"timestamp":"00:00:03.316","source":"Browser","level":"LOG","message":"user session in Navbar null"}
+{"timestamp":"00:00:03.316","source":"Browser","level":"LOG","message":"user session in Navbar null"}
+{"timestamp":"00:00:03.316","source":"Browser","level":"LOG","message":"user session in Navbar null"}
+{"timestamp":"00:00:03.888","source":"Server","level":"WARN","message":"2026-12-05T09:16:41.450Z WARN [Better Auth]: [better-auth] Base URL is not set. Set the baseURL option or BETTER_AUTH_URL env, or use a dynamic baseURL with allowedHosts for multi-host setups. Without it the origin is derived from the incoming request, and callbacks and redirects may not work correctly."}
+{"timestamp":"00:00:03.890","source":"Server","level":"WARN","message":"2026-12-05T09:16:41.452Z WARN [Better Auth]: Social provider google is missing clientId or clientSecret"}
+{"timestamp":"00:00:03.890","source":"Server","level":"WARN","message":"2026-12-05T09:16:41.452Z WARN [Better Auth]: Social provider github is missing clientId or clientSecret"}
+{"timestamp":"00:00:03.913","source":"Browser","level":"LOG","message":"user session in Navbar null"}
+{"timestamp":"00:00:03.913","source":"Browser","level":"LOG","message":"user session in Navbar null"}
